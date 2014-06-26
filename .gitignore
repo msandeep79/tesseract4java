@@ -4,3 +4,5 @@
 .settings
 bin
 build
+config.bat
+node_modules
