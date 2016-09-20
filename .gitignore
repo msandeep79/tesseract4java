@@ -2,3 +2,5 @@
 *.iml
 target/
 /gui/hs_err_pid*.log
+config.bat
+node_modules
